@@ -1,0 +1,6 @@
+{
+  "name": "บอร์ดงานโพสต์อิท",
+  "description": "เว็บแอปบันทึกงานบนไวท์บอร์ดโพสต์อิท พร้อมปฏิทิน สรุปงาน แจ้งเตือนผ่านไลน์ และซิงค์ข้อมูลลง Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
